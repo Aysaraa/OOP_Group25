@@ -20,6 +20,7 @@ The main goal of StreetPav is to reduce the number of animals living on the stre
 </p>
 
 
+<img width="1063" height="634" alt="Project-Meet" src="https://github.com/user-attachments/assets/7c4d9b87-b8c5-4d56-ba15-4ade1d5d8117" />
 
 
 
