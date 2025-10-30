@@ -1,2 +1,18 @@
-# OOP_Group25
-Ceng201 OOP Lesson's Project
+# CENG201 OOP Lesson - Street Paws Project - Group25
+
+## Group Members: 
+
+22050141034 - Aysara Yashuzakova
+
+
+![SteetPaws](https://github.com/user-attachments/assets/07cfce72-2000-46f1-97a4-a227b62c9ff0)
+
+## Project Overview : 
+
+Street Paw is a desktop application developed in C++ using the Qt framework.
+The aim of the project is to support stray cats and dogs by connecting volunteers, veterinarians, donors, and adopters in one platform.
+
+The system allows users to record and manage feeding points, report and treat injured animals, track neutering operations, organize donations, and publish adoption listings.
+It also includes a simple awareness section that provides first-aid information and general advice about animal care.
+
+The main goal of StreetPav is to reduce the number of animals living on the streets by promoting neutering, helping them find homes, and ensuring regular care.
