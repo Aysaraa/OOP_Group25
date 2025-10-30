@@ -4,8 +4,11 @@
 
 22050141034 - Aysara Yashuzakova
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/07cfce72-2000-46f1-97a4-a227b62c9ff0" width="350" alt="StreetPaws Logo">
+</p>
 
-![SteetPaws](https://github.com/user-attachments/assets/07cfce72-2000-46f1-97a4-a227b62c9ff0)
+
 
 ## Project Overview : 
 
@@ -16,3 +19,5 @@ The system allows users to record and manage feeding points, report and treat in
 It also includes a simple awareness section that provides first-aid information and general advice about animal care.
 
 The main goal of StreetPav is to reduce the number of animals living on the streets by promoting neutering, helping them find homes, and ensuring regular care.
+
+![SteetPaws](https://github.com/user-attachments/assets/07cfce72-2000-46f1-97a4-a227b62c9ff0)
