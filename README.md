@@ -21,5 +21,3 @@ The main goal of StreetPav is to reduce the number of animals living on the stre
 <p align="center">
   <img src="https://github.com/user-attachments/assets/07cfce72-2000-46f1-97a4-a227b62c9ff0" width="350" alt="StreetPaws Logo">
 </p>
-
-![SteetPaws](https://github.com/user-attachments/assets/07cfce72-2000-46f1-97a4-a227b62c9ff0)
