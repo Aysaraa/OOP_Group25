@@ -21,6 +21,9 @@ The main goal of StreetPav is to reduce the number of animals living on the stre
 ## Project Stage 2 Analysis: 
 https://github.com/Aysaraa/OOP_Group25/blob/main/Project-Stage-2-Report.pdf
 
+## Project Stage 3 Class Design Report: 
+https://github.com/Aysaraa/OOP_Group25/blob/main/Stage3-Report.pdf
+
 <p align="center">
   <img src="https://github.com/user-attachments/assets/07cfce72-2000-46f1-97a4-a227b62c9ff0" width="350" alt="StreetPaws Logo">
 </p>
