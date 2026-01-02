@@ -4,6 +4,10 @@
 
 22050141034 - Aysara Yashuzakova
 
+## Project Presentation
+
+https://www.youtube.com/watch?v=-Icmaiz6oWs&feature=youtu.be
+
 ## Project Overview : 
 
 Street Paw is a desktop application developed in C++ using the Qt framework.
