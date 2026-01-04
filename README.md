@@ -31,7 +31,11 @@ https://github.com/Aysaraa/OOP_Group25/blob/main/Project-Stage-2-Report.pdf
 
 ## Project Stage 3 Class Design Report: 
 https://github.com/Aysaraa/OOP_Group25/blob/main/Stage3-Report.pdf
+
+## Doxygen Report: 
 <img width="1684" height="844" alt="doxygen" src="https://github.com/user-attachments/assets/0cdf13d7-a284-4798-b7c3-f8b71b535d52" />
+
+
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/07cfce72-2000-46f1-97a4-a227b62c9ff0" width="350" alt="StreetPaws Logo">
