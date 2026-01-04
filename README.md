@@ -55,6 +55,14 @@ https://github.com/Aysaraa/OOP_Group25/tree/main/UI-Screenshots
 ## Dashboard Page UI Screenshot: 
 <img width="1196" height="750" alt="Dashboard Page" src="https://github.com/user-attachments/assets/c113dd79-924e-4f71-b79e-362e18b7881e" />
 
+## Final Class Diagrams: 
+
+<img width="1553" height="369" alt="class-5" src="https://github.com/user-attachments/assets/bbc984df-f3be-4806-b1cb-2b6e2481c338" />
+
+<img width="1770" height="492" alt="class-6" src="https://github.com/user-attachments/assets/6bdf38c4-9569-4170-b39c-c5929322c365" />
+
+<img width="1022" height="450" alt="class-7" src="https://github.com/user-attachments/assets/82661bdf-d2ba-4218-acb4-34b1d293b180" />
+
 
 ## Project Meet
 
