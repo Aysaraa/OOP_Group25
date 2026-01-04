@@ -1,0 +1,29 @@
+/** \mainpage StreetPaw Project Documentation
+ *
+ * \author Aysara Yashuzakova - 22050141034
+ *
+ * \section intro Introduction
+ * This project is a Qt-based desktop application developed to support
+ * street animal management, adoption, feeding, and emergency reporting.
+ *
+ * \section architecture Architecture
+ * The system follows a layered architecture:
+ * - Models
+ * - Repositories
+ * - Services
+ * - Controllers
+ * - Views
+ *
+ * \section features Key Features
+ * - Animal registration and management
+ * - Adoption workflows
+ * - Feeding spots and logs
+ * - Emergency case handling
+ * - Notification system
+ *
+ * \section tools Tools & Technologies
+ * - C++
+ * - Qt Framework
+ * - SQLite
+ * - Doxygen
+ */
