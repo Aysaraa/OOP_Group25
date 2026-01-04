@@ -38,6 +38,10 @@ https://github.com/Aysaraa/OOP_Group25/blob/main/Project-Stage-2-Report.pdf
 ## Project Stage 3 Class Design Report: 
 https://github.com/Aysaraa/OOP_Group25/blob/main/Stage3-Report.pdf
 
+## UI Pages Screenshots: 
+https://github.com/Aysaraa/OOP_Group25/tree/main/UI-Screenshots
+
+
 ## Doxygen Report: 
 <img width="1684" height="844" alt="doxygen" src="https://github.com/user-attachments/assets/0cdf13d7-a284-4798-b7c3-f8b71b535d52" />
 
