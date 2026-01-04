@@ -12,6 +12,14 @@ https://www.youtube.com/watch?v=-Icmaiz6oWs&feature=youtu.be
 
 https://github.com/Aysaraa/OOP_Group25/tree/main/StreetPaw
 
+## Project Codes with Doxygen: 
+
+https://github.com/Aysaraa/OOP_Group25/tree/main/StreetPaw%20-%20Doxygen%20Version
+
+## Doxygen Report HTML + Latex (Zip Format):
+
+https://github.com/Aysaraa/OOP_Group25/blob/main/Doxygen-documentation.zip
+
 ## Project Overview : 
 
 Street Paw is a desktop application developed in C++ using the Qt framework.
