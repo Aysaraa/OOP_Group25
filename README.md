@@ -42,8 +42,15 @@ https://github.com/Aysaraa/OOP_Group25/blob/main/Stage3-Report.pdf
 https://github.com/Aysaraa/OOP_Group25/tree/main/UI-Screenshots
 
 
-## Doxygen Report: 
+## Doxygen Report Screenshot: 
 <img width="1684" height="844" alt="doxygen" src="https://github.com/user-attachments/assets/0cdf13d7-a284-4798-b7c3-f8b71b535d52" />
+
+## Animals Page UI Screenshot: 
+<img width="1201" height="749" alt="Animals-Page" src="https://github.com/user-attachments/assets/11f8fba8-2139-4415-91af-f17cadfe30c7" />
+
+## Dashboard Page UI Screenshot: 
+<img width="1196" height="750" alt="Dashboard Page" src="https://github.com/user-attachments/assets/c113dd79-924e-4f71-b79e-362e18b7881e" />
+
 
 ## Project Meet
 
