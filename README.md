@@ -16,6 +16,8 @@ https://github.com/Aysaraa/OOP_Group25/tree/main/StreetPaw
 
 https://github.com/Aysaraa/OOP_Group25/tree/main/StreetPaw%20-%20Doxygen%20Version
 
+Note1 :Both non-Doxygen and Doxygen versions of the source code are available; I uploaded them as two separate folders.
+
 ## Doxygen Report HTML + Latex (Zip Format):
 
 https://github.com/Aysaraa/OOP_Group25/blob/main/Doxygen-documentation.zip
