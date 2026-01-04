@@ -22,9 +22,7 @@ It also includes a simple awareness section that provides first-aid information 
 
 The main goal of StreetPav is to reduce the number of animals living on the streets by promoting neutering, helping them find homes, and ensuring regular care.
 
-## Project Meet
 
-<img width="1063" height="634" alt="Project-Meet" src="https://github.com/user-attachments/assets/7c4d9b87-b8c5-4d56-ba15-4ade1d5d8117" />
 
 ## Project Stage 2 Analysis: 
 https://github.com/Aysaraa/OOP_Group25/blob/main/Project-Stage-2-Report.pdf
@@ -35,7 +33,9 @@ https://github.com/Aysaraa/OOP_Group25/blob/main/Stage3-Report.pdf
 ## Doxygen Report: 
 <img width="1684" height="844" alt="doxygen" src="https://github.com/user-attachments/assets/0cdf13d7-a284-4798-b7c3-f8b71b535d52" />
 
+## Project Meet
 
+<img width="1063" height="634" alt="Project-Meet" src="https://github.com/user-attachments/assets/7c4d9b87-b8c5-4d56-ba15-4ade1d5d8117" />
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/07cfce72-2000-46f1-97a4-a227b62c9ff0" width="350" alt="StreetPaws Logo">
